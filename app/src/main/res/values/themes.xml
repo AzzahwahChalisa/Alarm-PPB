@@ -1,0 +1,11 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <style name="Base.Theme.Menuvigasi"
+        parent="Theme.Material3.DayNight">
+
+    </style>
+
+    <style name="Theme.Menuvigasi"
+        parent="Base.Theme.Menuvigasi" />
+
+</resources>
